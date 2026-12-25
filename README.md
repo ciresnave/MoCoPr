@@ -1,5 +1,7 @@
 # MoCoPr (More Copper) 🔥
 
+**Superseded by [mcpant](https://crates.io/crates/mcpant).**
+
 A comprehensive and developer-friendly Rust implementation of the **Model Context Protocol (MCP)**, making it extremely simple to build MCP servers and clients with production-ready features.
 
 [![License](https://img.shields.io/crates/l/MoCoPr)](https://github.com/ciresnave/MoCoPr)
