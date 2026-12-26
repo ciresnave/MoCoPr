@@ -19,7 +19,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 authors = ["Eric Evans <ciresnave@gmail.com>"]
@@ -98,11 +98,11 @@ name = "mocopr"
 path = "src/lib.rs"
 
 [dependencies]
-mocopr-core = { version = "0.1.0", path = "mocopr-core" }
-mocopr-client = { version = "0.1.0", path = "mocopr-client" }
-mocopr-server = { version = "0.1.0", path = "mocopr-server" }
-mocopr-macros = { version = "0.1.0", path = "mocopr-macros" }
-mocopr-rbac = { version = "0.1.0", path = "mocopr-rbac" }
+mocopr-core = { version = "0.1.1", path = "mocopr-core" }
+mocopr-client = { version = "0.1.1", path = "mocopr-client" }
+mocopr-server = { version = "0.1.1", path = "mocopr-server" }
+mocopr-macros = { version = "0.1.1", path = "mocopr-macros" }
+mocopr-rbac = { version = "0.1.1", path = "mocopr-rbac" }
 
 [dev-dependencies]
 tokio = { workspace = true, features = ["test-util"] }

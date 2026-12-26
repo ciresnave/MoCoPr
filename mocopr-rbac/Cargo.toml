@@ -1,6 +1,6 @@
 [package]
 name = "mocopr-rbac"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors.workspace = true
 license.workspace = true
@@ -14,8 +14,8 @@ categories = ["authentication", "web-programming"]
 
 [dependencies]
 # Core MoCoPr dependencies
-mocopr-core = { version = "0.1.0", path = "../mocopr-core" }
-mocopr-server = { version = "0.1.0", path = "../mocopr-server" }
+mocopr-core = { version = "0.1.1", path = "../mocopr-core" }
+mocopr-server = { version = "0.1.1", path = "../mocopr-server" }
 
 # RBAC functionality
 role-system = { version = "0.1", features = ["async", "persistence", "audit"] }
